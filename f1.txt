@@ -1,0 +1,5 @@
+total 0
+drwxr-xr-x 1 ignacio ignacio 20 oct 14 22:04 .
+drwxr-xr-x 1 ignacio ignacio 18 oct 14 21:52 ..
+-rw-r--r-- 1 ignacio ignacio  0 oct 14 22:04 f1.txt
+drwxr-xr-x 1 ignacio ignacio 82 oct 14 21:53 .git
